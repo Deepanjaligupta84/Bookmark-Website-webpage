@@ -1,0 +1,108 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+
+    background:#f5f5f5;
+
+}
+
+.container{
+
+    width:90%;
+
+    max-width:1000px;
+
+    margin:auto;
+
+    padding:30px;
+
+}
+
+h1{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+}
+
+p {
+    text-align: center;
+}
+.form{
+
+    display:grid;
+
+    grid-template-columns:2fr 3fr 2fr 1fr;
+
+    gap:10px;
+
+}
+
+input,select{
+
+    padding:12px;
+
+    border-radius:8px;
+
+    border:1px solid gray;
+
+}
+
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+
+    /* Increase button size */
+    padding: 12px 24px;
+    font-size: 18px;
+}
+
+button:hover{
+
+    background:#c4daf1;
+
+}
+
+#search{
+
+    margin-top:20px;
+
+    width:100%;
+
+}
+
+.card{
+
+    background:white;
+
+    padding:20px;
+
+    margin-top:20px;
+
+    border-radius:10px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:0 5px 10px rgba(0,0,0,.1);
+
+}
+
+.actions button{
+
+    margin-left:5px;
+
+}
+
